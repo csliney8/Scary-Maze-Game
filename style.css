@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #111118;
+  color: #aaa;
+  font-family: 'Courier New', Courier, monospace;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 30px 16px;
+  user-select: none;
+}
+
+h1 {
+  font-size: 2rem;
+  letter-spacing: 8px;
+  color: #cc2222;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+#level-indicator,
+#status {
+  font-size: 0.8rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+/* The gray wall container */
+#maze {
+  width: 500px;
+  height: 400px;
+  background-color: #3d3d3d;
+  position: relative;
+  border: 2px solid #444;
+  cursor: crosshair;
+  margin: 12px 0;
+}
+
+/* White safe-path segments */
+.path-segment {
+  position: absolute;
+  background-color: #ddd;
+}
+
+/* Start and goal overlays */
+.start-marker {
+  position: absolute;
+  background-color: #1e8a3c;
+  z-index: 2;
+}
+
+.goal {
+  position: absolute;
+  background-color: #cc2222;
+  z-index: 2;
+}
+
+#legend {
+  font-size: 0.7rem;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+#start-btn,
+#play-again-btn {
+  padding: 10px 36px;
+  background: #cc2222;
+  color: #fff;
+  border: none;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.85rem;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+#start-btn:hover,
+#play-again-btn:hover {
+  background: #aa1111;
+}
+
+/* Jump scare overlay */
+#jumpscare {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: #000;
+  z-index: 9999;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+}
+
+#jumpscare.active {
+  display: flex;
+}
+
+#scary-img {
+  width: min(95vw, 800px);
+  height: auto;
+}
+
+#play-again-btn {
+  display: none;
+}
+
+#play-again-btn.visible {
+  display: block;
+}

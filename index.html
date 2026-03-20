@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Scary Maze</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>The Scary Maze</h1>
+  <div id="level-indicator">Level 1 of 3</div>
+  <div id="status">Click START to begin</div>
+
+  <div id="maze"></div>
+
+  <div id="legend">[ GREEN = Start ] &nbsp; [ RED = Goal ]</div>
+
+  <button id="start-btn">Start Game</button>
+
+  <!-- Jump scare overlay -->
+  <div id="jumpscare">
+    <img src="pennywise.jpg" alt="scary face" id="scary-img">
+    <button id="play-again-btn">Play Again</button>
+  </div>
+
+  <script src="level.js"></script>
+  <script src="game.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
